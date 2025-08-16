@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Django Dynamic Portfolio Website
 
 This project is a dynamic, professional, and interactive portfolio website built with Django. All resume and portfolio content is managed via the Django admin panel, making updates easy and code-free.
@@ -48,3 +49,6 @@ This project is a dynamic, professional, and interactive portfolio website built
 ---
 
 For more details, see the code and comments in each app section.
+=======
+# Profile
+>>>>>>> 532ad71d2bf71b186130074c5365797301d64140
